@@ -41,7 +41,11 @@ flowchart LR
 
 ## Languages
 
-Python · JavaScript · TypeScript · Java · C++ · C · Go · Rust · C# · Kotlin · PHP · SQL
+**39 file types parsed.** **15 languages with fully proven call & inheritance graphs** — recall floor **1.00**, locked as regression gates:
+
+Python · JavaScript · TypeScript · Java · C# · Go · Rust · Kotlin · Swift · Scala · Dart · Haskell · OCaml · Solidity · Zig
+
+Plus partial call extraction for C, C++, PHP, Ruby and others, and value-level data-flow edges (the foundation of the taint-analysis engine built on top of this graph).
 
 Zero-false-positive extraction policy: an edge is only recorded when the resolver can prove it. Precision over recall — agents must be able to trust the graph.
 
@@ -51,7 +55,7 @@ Dogfooded on a real production codebase:
 
 - **8,000+ entities** / **8,700+ edges**
 - **480+ tests**
-- **11-pass** pipeline, **12 languages**, **21 MCP tools**
+- **11-pass** pipeline, **15 languages** full-depth / **39 file types** parsed, **21 MCP tools**
 - Zero external dependencies in the analysis core (Tree-sitter grammars vendored & hash-locked)
 
 ## Stack
